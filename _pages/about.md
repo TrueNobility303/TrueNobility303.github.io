@@ -10,7 +10,7 @@ redirect_from:
 
 I am now a fourth-year Ph.D. student at [Institute for Interdisciplinary Information Sciences](https://iiis.tsinghua.edu.cn/about/), Tsinghua University, advised by Professor [Jingzhao Zhang](https://scholar.google.com/citations?user=8NudxYsAAAAJ&hl=en&oi=ao). I am also an intern of [Shanghai Qi Zhi Institute](https://www.sqz.ac.cn/).  Previously, I did my undergraduate studies at the [School of Data Science](http://www.sds.fudan.edu.cn), Fudan University, advised by Professor [Luo Luo](https://luoluo-sds.github.io). 
 
-<b>I will join [Data Science and Analytics Thrust](https://dsa.hkust-gz.edu.cn/), The Hong Kong University of Science and Technology (Guangzhou) in Summer 2027 </b>. 
+<b>I will join [Data Science and Analytics Thrust](https://dsa.hkust-gz.edu.cn/), The Hong Kong University of Science and Technology (Guangzhou) as an Assistant Professor in Summer 2027 </b>. 
 
 <h2> Selected Awards </h2>
 <ul>
