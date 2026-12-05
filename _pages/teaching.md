@@ -20,10 +20,10 @@ title: "Teaching and Services"
 <ul>
 <font size="3">
 <li><p>
-Journal Reviewer: JMLR, TPAMI.
+Journal Reviewer: Mathematical Programming, Mathematics of Operational Research, JMLR, TPAMI.
 </p></li>
 <li><p>
-Conference Reviewer: SODA, ICLR, ICML, NeurIPS, AISTATS.
+Conference Reviewer: COLT, SODA, ICLR, ICML, NeurIPS, AISTATS.
 </p></li>
 </font>
 </ul>
