@@ -314,14 +314,6 @@ arXiv preprint.
 </p>
 </li>
 
-<li>
-<p>
-Yuxing Liu, <b>Lesi Chen</b>, and Luo Luo,
-<i>Decentralized Convex Finite-Sum Optimization with Better Smoothness Dependence</i>, Journal of Machine Learning Research, 1-67, <a href="http://www.jmlr.org/papers/volume27/26-0921/26-0921.pdf">[JMLR 2026]</a> <br>
-<i>Preliminary version</i> in International Conference on Machine Learning. <a href="https://proceedings.mlr.press/v235/liu24i.html">[ICML 2024]</a>
-</p>
-</li>
-
 
 <li>
 <p>
@@ -331,6 +323,13 @@ Journal of Machine Learning Research, 1-54, <a href="https://arxiv.org/abs/2511.
 </p>
 </li>
 
+<li>
+<p>
+Yuxing Liu, <b>Lesi Chen</b>, and Luo Luo,
+<i>Decentralized Convex Finite-Sum Optimization with Better Smoothness Dependence</i>, Journal of Machine Learning Research, 1-67, <a href="http://www.jmlr.org/papers/volume27/26-0921/26-0921.pdf">[JMLR 2026]</a> <br>
+<i>Preliminary version</i> in International Conference on Machine Learning. <a href="https://proceedings.mlr.press/v235/liu24i.html">[ICML 2024]</a>
+</p>
+</li>
 
 <li>
 <p>
