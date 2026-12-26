@@ -199,7 +199,7 @@ author_profile: true
 
   <div id="tab-highlighted" class="pub-tab-content">
 
-    <h2>Optimization Theory</h2>
+    <h2>Optimization X Game Theory</h2>
 
     My series of work provides (near-)optimal algorithms and matching lower bounds on target precision $\epsilon$ for solving game-structured optimization such as minimax and bilevel optimization.
 
@@ -249,7 +249,7 @@ author_profile: true
 </li>
   </ol>
     
-    <h2>AI for Optimization</h2>
+    <h2>LLM for Optimization</h2>
     I've been exploring these questions in second-order optimization for more than one year, and I'm excited to see them fully resolved with the assistance of GPT. <a href="https://github.com/AI4Optimization/ai-for-optimization">[Github Repo]</a>
   <ol class="custom-ol"><font size="3">
 <li><p>
